@@ -1,0 +1,8 @@
+{
+    "postman.settings.dotenv-detection-notification-visibility": false,
+    "jest.outputConfig": {
+        "revealOn": "run",
+        "revealWithFocus": "test-results",
+        "clearOnRun": "none"
+    }
+}

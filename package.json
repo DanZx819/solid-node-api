@@ -1,0 +1,49 @@
+{
+  "name": "solid-api",
+  "version": "1.0.0",
+  "description": "Gympass Style App.",
+  "main": "dist/server.js",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "start": "node build/server.js",
+    "build": "tsup src --out-dir build",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run --project unit",
+    "test:e2e": "vitest run --project e2e",
+    "test:covarage": "vitest run --coverage",
+    "test:ui": "vitest --ui"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@rocketseat/eslint-config": "2.2.2",
+    "@types/bcryptjs": "2.4.6",
+    "@types/node": "26.1.2",
+    "@types/pg": "8.20.0",
+    "@types/supertest": "7.2.1",
+    "@vitest/coverage-v8": "4.1.10",
+    "eslint": "8.57.1",
+    "prisma": "7.9.1",
+    "supertest": "7.2.2",
+    "tsup": "8.5.1",
+    "tsx": "4.23.1",
+    "typescript": "7.0.2",
+    "vite-tsconfig-paths": "6.1.1",
+    "vitest": "4.1.10"
+  },
+  "dependencies": {
+    "@fastify/cookie": "11.1.2",
+    "@fastify/jwt": "10.2.2",
+    "@prisma/adapter-pg": "7.9.1",
+    "@prisma/client": "7.9.1",
+    "@vitest/ui": "4.1.10",
+    "bcryptjs": "3.0.3",
+    "dayjs": "1.11.21",
+    "dotenv": "17.4.2",
+    "fastify": "5.10.0",
+    "pg": "8.22.0",
+    "zod": "4.4.3"
+  }
+}
