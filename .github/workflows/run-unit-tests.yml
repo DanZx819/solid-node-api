@@ -8,11 +8,16 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - uses: actions/checkout@v3
-      - uses: actions/setup-node@v3
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
         with:
           node-version: 24
           cache: 'npm'
       - run: npm ci
 
-      - run: rpm run test
+      - run: npx prisma generate
+        env:
+          DATABASE_URL: postgresql://docker:docker@localhost:5432/apisolid
+          JWT_SECRET: ci-secret
+
+      - run: npm run test
